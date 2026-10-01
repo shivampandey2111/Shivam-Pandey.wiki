@@ -1,0 +1,1 @@
+**Shivam Pandey** Born - 18 July 1998 ( age 27 Years), Sultanpur,Uttar Pradesh, India. Occupations ( Working )- Medical Services (Artemis Hospital) * Artist * activist. Years active - 2021–Present.
